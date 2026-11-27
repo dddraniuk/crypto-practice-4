@@ -1,0 +1,14 @@
+
+# Private RSA keys
+keys/*_private.pem
+
+# AES secret key
+keys/aes_key.bin
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
